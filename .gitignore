@@ -1,0 +1,23 @@
+# Rust
+/target/
+Cargo.lock
+
+# WASM/Trunk
+/dist/
+*.wasm
+*.js
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Autres
+node_modules/
+
+README_explain.md
